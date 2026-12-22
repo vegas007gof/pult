@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pult — удалённая помощь с компьютера в браузере</title>
+  <meta name="description" content="Pult — удалённое управление компьютером по коду. Человек запускает агент, а помощник подключается из браузера после подтверждения.">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 3.5 19 11l-6.1 1.5L10 19 5 3.5Z" fill="currentColor"/></svg>
+        </span>
+        Pult
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#how">Как работает</a>
+        <a href="#limits">Ограничения</a>
+        <a class="btn btn-small btn-primary" href="/viewer">Я помогаю</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow">Удалённый доступ из браузера</div>
+        <h1>Помогите с компьютером, <em>не переезжая</em> к нему.</h1>
+        <p class="hero-text">
+          Человек запускает агент и передаёт код. Вы открываете браузер, вводите код
+          и управляете его экраном после подтверждения.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/viewer">Я помогаю</a>
+          <a class="btn btn-secondary" href="/download">Скачать агент</a>
+        </div>
+        <p class="hero-note">Windows 10/11 · помощнику не нужно ничего устанавливать</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="browser-mock">
+          <div class="browser-inner">
+            <div class="browser-bar">
+              <span class="browser-dot"></span>
+              <span class="browser-dot"></span>
+              <span class="browser-dot"></span>
+              <span class="browser-url"></span>
+            </div>
+            <div class="mock-screen">
+              <div class="mock-window">
+                <div class="mock-window-top">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-window-body">
+                  <div class="mock-line short"></div>
+                  <div class="mock-line"></div>
+                  <div class="mock-line mid"></div>
+                  <div class="mock-button"></div>
+                </div>
+              </div>
+              <div class="mock-cursor"></div>
+              <div class="mock-agent">
+                <div class="mock-agent-label">Код для подключения</div>
+                <div class="mock-agent-code">7KQ2MD</div>
+                <div class="mock-agent-status">Ожидаем подключение</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="how">
+      <div class="section-header">
+        <h2>Три шага до подключения</h2>
+        <p class="section-lead">Без лишних установок и регистраций.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-number">01</div>
+          <h3>Запустите агент</h3>
+          <p>На компьютере, которому нужна помощь, откройте Pult Agent. Он покажет код из шести символов.</p>
+        </article>
+        <article class="step">
+          <div class="step-number">02</div>
+          <h3>Передайте код</h3>
+          <p>Отправьте код тому, кто помогает. Вместе с кодом можно передать, что именно нужно сделать.</p>
+        </article>
+        <article class="step">
+          <div class="step-number">03</div>
+          <h3>Подключитесь из браузера</h3>
+          <p>Помощник открывает сайт, вводит код и получает экран после подтверждения на стороне пользователя.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container split" id="limits">
+      <div>
+        <h2>Что важно знать</h2>
+        <ul class="check-list">
+          <li>Подключение происходит только после вашего подтверждения.</li>
+          <li>Код действует, пока открыт агент. Постоянного доступа и установки службы нет.</li>
+          <li>Помощнику не нужно ставить приложение: достаточно браузера.</li>
+          <li>MVP работает только на Windows. Без звука, файлов, буфера обмена и UAC-окон.</li>
+          <li>Экран передаётся по WebSocket. Это прототип, а не замена AnyDesk для критичных задач.</li>
+        </ul>
+      </div>
+      <aside class="callout">
+        <p class="callout-title">Для онлайн-школ и наставников</p>
+        <p>
+          Ученик запускает агент, вы подключаетесь и показываете, где нажать.
+          Удобно, когда человек застрял с AI-сервисом, настройкой или первым запуском.
+        </p>
+        <a href="/viewer">Проверить подключение →</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Pult — MVP удалённого доступа. Только Windows.</span>
+      <span>Без звука, файлов и постоянного доступа.</span>
+    </div>
+  </footer>
+</body>
+</html>

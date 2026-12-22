@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Скачать Pult Agent</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 3.5 19 11l-6.1 1.5L10 19 5 3.5Z" fill="currentColor"/></svg>
+        </span>
+        Pult
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="/">На главную</a>
+        <a class="btn btn-small btn-primary" href="/viewer">Я помогаю</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="download-main">
+    <section class="download-card">
+      <div class="eyebrow">Windows 10/11</div>
+      <h1>Pult Agent</h1>
+      <p>
+        Агент запускается на компьютере, которому нужна помощь. Он покажет код,
+        который нужно передать тому, кто будет подключаться.
+      </p>
+      <a class="btn btn-primary" href="/download/agent">Скачать PultAgent-win64.zip</a>
+
+      <p style="margin-top: 28px">
+        Распакуйте архив и запустите <code>PultAgent.exe</code>. Сборка не подписана,
+        поэтому Windows может показать предупреждение SmartScreen. Нажмите
+        «Подробнее» и «Выполнить в любом случае».
+      </p>
+      <p>
+        По умолчанию агент подключается к <code>ws://127.0.0.1:8000/ws/agent</code>.
+        Для другого сервера положите рядом с exe файл <code>server.txt</code> с адресом
+        или запустите агент с параметром:
+      </p>
+      <pre>PultAgent.exe --server wss://ваш-сервер/ws/agent</pre>
+      <p>
+        Самый простой способ: открыть «Свойства» ярлыка и добавить параметр
+        <code>--server</code> или создать рядом с exe файл <code>server.txt</code>.
+      </p>
+      <p>
+        После запуска на компьютере появится окно с кодом. Доступ к экрану и управлению
+        появится только после нажатия «Разрешить».
+      </p>
+      <p class="join-note">
+        MVP: только Windows, без звука, файлов, буфера обмена и UAC-окон.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
