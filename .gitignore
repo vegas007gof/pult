@@ -1,13 +1,10 @@
 .venv/
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.chrome-cdp/
-.tmp/
-build*/
+build/
 dist/
 *.spec
 *.log
-server/downloads/PultAgent/
-server/downloads/PultAgent-win64.zip
-_target.txt
+_test_*
+_test_config*.json
+_host_info.txt
